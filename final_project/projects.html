@@ -1,0 +1,74 @@
+<!--
+Name: Madydelyn Hernandez
+Date: 4.15.26
+Description: Projects page for final web site project
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Maydelyn IT Portfolio</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body class="projects-page">
+  <header>
+    <h1>Maydelyn IT Portfolio</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="projects.html" class="current">Projects</a></li>
+        <li><a href="skills.html">Skills & Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>My Projects</h2>
+      <p>
+        This page highlights projects that helped me build both technical and web development skills.
+      </p>
+    </section>
+
+    <section class="projects-grid">
+      <article class="card">
+        <h3>Nginx Web Server Deployment with Docker</h3>
+
+        <div class="project-images">
+          <img src="images/project1.jpg" alt="Ubuntu virtual machine and Nginx setup">
+          <img src="images/project1b.jpg" alt="Static website hosted with Nginx container">
+        </div>
+
+        <p>
+          In this project, I launched an Ubuntu virtual machine that ran an Nginx web server.
+          I then installed Docker and ran Nginx inside a container. After that, I created a
+          simple static HTML website and hosted it through the Nginx container using a local
+          bind mount. This project helped me understand Docker, deployment, and how to host
+          a basic website in a containerized environment.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Halloween Store Website</h3>
+
+        <div class="project-images single-project-image">
+          <img src="images/project2.jpg" alt="Screenshot of Halloween Store website">
+        </div>
+
+        <p>
+          This project involved building a multi-page website using HTML and CSS. It focused on
+          page structure, navigation, layout, and responsive web design. It helped me improve my
+          understanding of how to create a user-friendly website with consistent styling.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="index.html">Back to Home</a></p>
+  </footer>
+</body>
+</html>
